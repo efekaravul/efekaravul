@@ -39,14 +39,14 @@ INFO_RIGHT = 842.0
 
 IDENTITY = [
     ("Role", "AI/ML Engineering"),
-    ("Focus", "Machine learning · deep learning"),
+    ("Focus", "Machine learning · deep learning · LLMs"),
     ("Study", "Software Engineering · Year 3"),
     ("School", "Istanbul Aydin University"),
-    ("Stack", "Python · PyTorch · scikit-learn"),
+    ("Stack", "Python · PyTorch · torchvision · scikit-learn"),
     ("Kaggle", "kaggle.com/efekaravul"),
     ("Docs", "Bilingual TR / EN on every notebook"),
     ("Contact", "efekaravul@gmail.com"),
-    ("Status", "Building, training, evaluating"),
+    ("Status", "DL course done · building, training, evaluating"),
 ]
 
 SWATCHES = ["#ff7b72", "#ffa657", "#e3b341", "#7ee787",
@@ -118,9 +118,21 @@ def whoami(static: bool) -> str:
 PROJECTS = [
     (
         "applied-deep-learning-and-generative-ai",
-        "PyTorch · in progress",
-        "Hands-on training loops, regression, binary and multiclass classification, and CIFAR-10 CNNs.",
-        "Current: PyTorch and computer vision · Next: transfer learning, transformers, GPT",
+        "PyTorch · completed",
+        "Training loops → CNNs → transfer learning → Vision Transformer → GPT, every notebook bilingual.",
+        "CIFAR-10: 72.4% CNN vs 33.5% linear · EfficientNet-B0 transfer · ViT-B from the paper",
+    ),
+    (
+        "shakespeare-gpt",
+        "PyTorch · decoder-only GPT",
+        "Character tokenizer, causal self-attention, temperature sampling; five lesson bugs fixed before training.",
+        "Trained on a free GitHub Actions CPU runner instead of local hardware",
+    ),
+    (
+        "vision-transformer-from-scratch",
+        "ViT-Base · Caltech-101",
+        "Patch embedding, class token, position embedding, MSA and MLP blocks rebuilt from the paper's equations.",
+        "224² image → 196 patches × 768 → 197 tokens, shape-checked block by block",
     ),
     (
         "istanbul-housing-price-prediction",
@@ -172,7 +184,7 @@ PROJECTS = [
     ),
 ]
 
-FOOTER = "Every notebook is documented bilingually (TR / EN) — the reasoning, not just the code."
+FOOTER = "Every notebook is documented bilingually (TR / EN) — the reasoning, and the bugs, not just the code."
 
 
 def portfolio(static: bool) -> str:
@@ -220,16 +232,16 @@ def portfolio(static: bool) -> str:
 
 FOCUS = [
     ("ML", "regression · classification · ensembles · XGBoost · LightGBM"),
-    ("deep learning", "PyTorch · autograd · training loops · checkpoints · CNNs"),
+    ("deep learning", "PyTorch · training loops · CNNs · transfer learning · ViT · GPT"),
     ("data prep", "pandas · NumPy · feature engineering · encoding · imputation"),
     ("discipline", "train / test splits · leakage-safe pipelines · cross-validation"),
     ("evaluation", "baselines · RMSE / MAE · precision / recall / F1 · error analysis"),
-    ("next steps", "transfer learning · NLP · transformers · generative AI"),
-    ("tooling", "Python · scikit-learn · PyTorch · Streamlit · Jupyter · Git"),
+    ("transformers", "patch embedding · multi-head attention · causal masking · sampling"),
+    ("tooling", "Python · scikit-learn · PyTorch · torchvision · Streamlit · Jupyter · Git"),
 ]
 
-NOW = ("AI/ML engineering: building models, comparing baselines, "
-       "and turning experiments into applications.")
+NOW = ("Deep learning course completed: from training loops to CNNs, "
+       "ViT and a GPT trained from scratch.")
 
 
 def focus(static: bool) -> str:

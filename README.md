@@ -14,14 +14,15 @@
 
 <img src="./assets/whoami.svg" width="860" alt="Efe Karavul: third-year Software Engineering student at Istanbul Aydin University, focused on AI/ML Engineering with Python, PyTorch and scikit-learn">
 
-<img src="./assets/portfolio.svg" width="860" alt="Featured work: applied deep learning with PyTorch, Istanbul housing price prediction with XGBoost and Streamlit, and machine learning notebooks covering regression, classification and ensembles">
+<img src="./assets/portfolio.svg" width="860" alt="Featured work: a completed applied deep learning course with PyTorch, ShakespeareGPT (a character-level GPT written from scratch), a Vision Transformer rebuilt from the paper, Istanbul housing price prediction with XGBoost and Streamlit, and machine learning notebooks covering regression, classification and ensembles">
 
-<img src="./assets/focus.svg" width="860" alt="AI/ML Engineering focus: machine learning, PyTorch, CNNs, feature engineering, leakage-safe pipelines and model evaluation. Next steps: transfer learning, NLP, transformers and generative AI">
+<img src="./assets/focus.svg" width="860" alt="AI/ML Engineering focus: machine learning, PyTorch, CNNs, feature engineering, leakage-safe pipelines and model evaluation, transfer learning, Vision Transformers and a GPT trained from scratch">
 
 </div>
 
 <p align="center">
   <a href="https://github.com/efekaravul/Applied-Deep-Learning-And-Generative-AI"><code>deep-learning</code></a> ·
+  <a href="https://github.com/efekaravul/ShakespeareGPT"><code>shakespeare-gpt</code></a> ·
   <a href="https://github.com/efekaravul/istanbul-housing-price-prediction"><code>istanbul-housing</code></a> ·
   <a href="https://github.com/efekaravul/Applied-Data-Engineering-And-Machine-Learning"><code>machine-learning</code></a> ·
   <a href="https://www.kaggle.com/code/efekaravul/used-car-price-adaboost-regression"><code>used-car-price-adaboost</code></a> ·
