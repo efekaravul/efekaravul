@@ -12,11 +12,11 @@
 
 <img src="./assets/contrib-heatmap.svg" width="860" alt="Efe Karavul's GitHub contribution heatmap for the last year">
 
-<img src="https://raw.githubusercontent.com/efekaravul/efekaravul/main/assets/whoami.svg?v=20261211" width="860" alt="Efe Karavul: third-year Software Engineering student at Istanbul Aydin University, focused on AI/ML Engineering with Python, PyTorch and scikit-learn">
+<img src="https://raw.githubusercontent.com/efekaravul/efekaravul/main/assets/whoami.svg?v=20261212" width="860" alt="Efe Karavul: fourth-year Software Engineering student at Istanbul Aydin University, focused on AI/ML Engineering with Python, PyTorch and scikit-learn">
 
-<img src="https://raw.githubusercontent.com/efekaravul/efekaravul/main/assets/portfolio.svg?v=20261211" width="860" alt="Featured work: a completed applied deep learning course with PyTorch, ShakespeareGPT (a character-level GPT written from scratch), a Vision Transformer rebuilt from the paper, Istanbul housing price prediction with XGBoost and Streamlit, and machine learning notebooks covering regression, classification and ensembles">
+<img src="https://raw.githubusercontent.com/efekaravul/efekaravul/main/assets/portfolio.svg?v=20261212" width="860" alt="Featured work: a completed applied deep learning course with PyTorch, ShakespeareGPT (a character-level GPT written from scratch), a Vision Transformer rebuilt from the paper, Istanbul housing price prediction with XGBoost and Streamlit, and machine learning notebooks covering regression, classification and ensembles">
 
-<img src="https://raw.githubusercontent.com/efekaravul/efekaravul/main/assets/focus.svg?v=20261211" width="860" alt="AI/ML Engineering focus: machine learning, PyTorch, CNNs, feature engineering, leakage-safe pipelines and model evaluation, transfer learning, Vision Transformers and a GPT trained from scratch">
+<img src="https://raw.githubusercontent.com/efekaravul/efekaravul/main/assets/focus.svg?v=20261212" width="860" alt="AI/ML Engineering focus: machine learning, PyTorch, CNNs, feature engineering, leakage-safe pipelines and model evaluation, transfer learning, Vision Transformers and a GPT trained from scratch">
 
 </div>
 

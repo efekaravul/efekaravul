@@ -40,7 +40,7 @@ INFO_RIGHT = 842.0
 IDENTITY = [
     ("Role", "AI/ML Engineering"),
     ("Focus", "Machine learning · deep learning · LLMs"),
-    ("Study", "Software Engineering · Year 3"),
+    ("Study", "Software Engineering · Year 4"),
     ("School", "Istanbul Aydin University"),
     ("Stack", "Python · PyTorch · torchvision · scikit-learn"),
     ("Kaggle", "kaggle.com/efekaravul"),
@@ -126,7 +126,7 @@ PROJECTS = [
         "shakespeare-gpt",
         "PyTorch · decoder-only GPT",
         "Character tokenizer, causal self-attention, temperature sampling; five lesson bugs fixed before training.",
-        "Trained on a free GitHub Actions CPU runner instead of local hardware",
+        "3.2M params trained on a free GitHub Actions CPU runner in 64 min: test loss 4.17 → 1.50",
     ),
     (
         "vision-transformer-from-scratch",
